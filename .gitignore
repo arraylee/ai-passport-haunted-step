@@ -1,0 +1,18 @@
+# ESP-IDF and host builds
+build/
+build-host/
+managed_components/
+sdkconfig.old
+
+# Generated release checks and local packages
+releases/
+release-*/
+
+# Python and macOS caches
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local editor files
+.vscode/
+.idea/
